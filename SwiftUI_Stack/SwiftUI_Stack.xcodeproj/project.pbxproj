@@ -17,6 +17,8 @@
 		82726C2E2B1F566000B8C53A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 82726C2D2B1F566000B8C53A /* Assets.xcassets */; };
 		82726C312B1F566000B8C53A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 82726C302B1F566000B8C53A /* Preview Assets.xcassets */; };
 		82726C382B1F567600B8C53A /* MyProjectCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82726C372B1F567600B8C53A /* MyProjectCard.swift */; };
+		82A38CEA2B2455F500B5BD15 /* MyTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A38CE92B2455F500B5BD15 /* MyTabView.swift */; };
+		82A38CEC2B24571D00B5BD15 /* MyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A38CEB2B24571D00B5BD15 /* MyView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +33,8 @@
 		82726C2D2B1F566000B8C53A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		82726C302B1F566000B8C53A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		82726C372B1F567600B8C53A /* MyProjectCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyProjectCard.swift; sourceTree = "<group>"; };
+		82A38CE92B2455F500B5BD15 /* MyTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTabView.swift; sourceTree = "<group>"; };
+		82A38CEB2B24571D00B5BD15 /* MyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,7 +70,9 @@
 				82726C292B1F565F00B8C53A /* SwiftUI_StackApp.swift */,
 				82726C2B2B1F565F00B8C53A /* ContentView.swift */,
 				82726C372B1F567600B8C53A /* MyProjectCard.swift */,
+				82A38CE92B2455F500B5BD15 /* MyTabView.swift */,
 				826BB34E2B20A29E00545461 /* MyCard.swift */,
+				82A38CEB2B24571D00B5BD15 /* MyView.swift */,
 				82161DF82B1FF6C400AAB18D /* MyBasicCard.swift */,
 				826BB3522B20A68D00545461 /* MyList.swift */,
 				826BB3562B20B92500545461 /* MyProfileView.swift */,
@@ -157,11 +163,13 @@
 			files = (
 				826BB3572B20B92500545461 /* MyProfileView.swift in Sources */,
 				82726C382B1F567600B8C53A /* MyProjectCard.swift in Sources */,
+				82A38CEC2B24571D00B5BD15 /* MyView.swift in Sources */,
 				82726C2C2B1F565F00B8C53A /* ContentView.swift in Sources */,
 				82161DF92B1FF6C400AAB18D /* MyBasicCard.swift in Sources */,
 				826BB34F2B20A29E00545461 /* MyCard.swift in Sources */,
 				82726C2A2B1F565F00B8C53A /* SwiftUI_StackApp.swift in Sources */,
 				826BB3532B20A68D00545461 /* MyList.swift in Sources */,
+				82A38CEA2B2455F500B5BD15 /* MyTabView.swift in Sources */,
 				826BB3552B20B5D000545461 /* MyNavigationView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
